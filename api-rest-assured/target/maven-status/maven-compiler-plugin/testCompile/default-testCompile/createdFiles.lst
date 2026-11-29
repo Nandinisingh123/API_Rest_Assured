@@ -1,0 +1,6 @@
+com\nandini\api\tests\BookingTest.class
+com\nandini\api\tests\GetBookingTest.class
+com\nandini\api\tests\PutBooking.class
+com\nandini\api\tests\PatchBooking.class
+com\nandini\api\tests\PostBooking.class
+com\nandini\api\tests\DeleteBooking.class
